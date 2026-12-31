@@ -1,0 +1,88 @@
+{
+  "habit": [
+    {
+      "id": "mybe72e8zvew4",
+      "item": "Avoid Junk Food",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "mybe73nw21lxz",
+      "item": "Avoid Junk Food",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "mybe78r1umxe1",
+      "item": "Read",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "mybe7athit48f",
+      "item": "Read",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "mybe7cl2d07z2",
+      "item": "Read",
+      "date": "2026-12-31"
+    },
+    {
+      "id": "mybe7dn9ebrt8",
+      "item": "Workout",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "mybe7gm5i2a0k",
+      "item": "Workout",
+      "date": "2026-12-31"
+    },
+    {
+      "id": "mybe7jodkphyb",
+      "item": "Workout",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "mybeljmoux5fp",
+      "item": "1",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "mybelk0fmbdpv",
+      "item": "2",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "mybelkcx4gn0p",
+      "item": "3",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "mybelkvbpada4",
+      "item": "4",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "mybelutr54t6h",
+      "item": "44",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "mybelxvsiupyf",
+      "item": "5",
+      "date": "2026-12-30"
+    }
+  ],
+  "meals": [
+    {
+      "date": "2026-12-31",
+      "meal": "Breakfast",
+      "food": "Boiled egg",
+      "grams": "300",
+      "time": "09:44",
+      "protein": 39,
+      "calories": 465,
+      "fiber": 0,
+      "calcium": 150,
+      "id": "mybcv0n8y71g7"
+    }
+  ]
+}

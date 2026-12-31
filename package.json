@@ -1,0 +1,30 @@
+{
+  "name": "lifeledger",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "type": "image/x-icon",
+      "sizes": "16x16"
+    }
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backend\" \"vite\"",
+    "build": "vite build",
+    "start": "npm start --prefix backend",
+    "postinstall": "npm install --prefix backend"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "recharts": "^2.15.0",
+    "jspdf": "^4.0.0",
+    "jspdf-autotable": "^5.0.2"
+  },
+  "devDependencies": {
+    "vite": "^6.3.0",
+    "concurrently": "^9.1.0"
+  }
+}

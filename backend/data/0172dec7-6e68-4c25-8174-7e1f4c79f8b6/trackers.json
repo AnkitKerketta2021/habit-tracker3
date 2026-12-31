@@ -1,0 +1,199 @@
+[
+  {
+    "id": "habit",
+    "name": "Habits",
+    "kind": "check",
+    "items": [
+      {
+        "name": "Read"
+      },
+      {
+        "name": "Workout"
+      },
+      {
+        "name": "Meditate"
+      },
+      {
+        "name": "Journal"
+      },
+      {
+        "name": "Avoid Junk Food",
+        "avoid": true
+      }
+    ]
+  },
+  {
+    "id": "expense",
+    "name": "Expenses",
+    "kind": "log",
+    "metric": "amount",
+    "fields": [
+      {
+        "key": "title",
+        "label": "Title",
+        "type": "text"
+      },
+      {
+        "key": "amount",
+        "label": "Amount",
+        "type": "number"
+      },
+      {
+        "key": "category",
+        "label": "Category",
+        "type": "select",
+        "options": [
+          "Food",
+          "Travel",
+          "Bills",
+          "Shopping",
+          "Health",
+          "Other"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "workout",
+    "name": "Gym workout",
+    "kind": "log",
+    "metric": "minutes",
+    "fields": [
+      {
+        "key": "muscle",
+        "label": "Muscle",
+        "type": "select",
+        "options": [
+          "Chest",
+          "Back",
+          "Biceps",
+          "Triceps",
+          "Shoulder",
+          "Legs",
+          "Abs",
+          "Cardio",
+          "Mobility"
+        ]
+      },
+      {
+        "key": "exercise",
+        "label": "Exercise",
+        "type": "list"
+      },
+      {
+        "key": "sets",
+        "label": "Sets",
+        "type": "number"
+      },
+      {
+        "key": "reps",
+        "label": "Reps",
+        "type": "number"
+      },
+      {
+        "key": "weight",
+        "label": "Weight (kg)",
+        "type": "number",
+        "optional": true
+      },
+      {
+        "key": "minutes",
+        "label": "Workout time (min)",
+        "type": "number",
+        "optional": true
+      }
+    ]
+  },
+  {
+    "id": "meals",
+    "name": "Daily meals",
+    "kind": "log",
+    "metric": "protein",
+    "extendable": "meal",
+    "filterKey": "meal",
+    "fields": [
+      {
+        "key": "meal",
+        "label": "Meal",
+        "type": "select",
+        "options": [
+          "Breakfast",
+          "Lunch",
+          "Dinner"
+        ]
+      },
+      {
+        "key": "food",
+        "label": "What I had",
+        "type": "list"
+      },
+      {
+        "key": "grams",
+        "label": "Grams",
+        "type": "number",
+        "optional": true
+      },
+      {
+        "key": "time",
+        "label": "Time",
+        "type": "time"
+      },
+      {
+        "key": "protein",
+        "label": "Protein",
+        "type": "number",
+        "auto": true
+      },
+      {
+        "key": "calories",
+        "label": "Calories",
+        "type": "number",
+        "auto": true
+      },
+      {
+        "key": "fiber",
+        "label": "Fiber",
+        "type": "number",
+        "auto": true
+      },
+      {
+        "key": "calcium",
+        "label": "Calcium",
+        "type": "number",
+        "auto": true
+      }
+    ],
+    "extra": [
+      "Snacks"
+    ]
+  },
+  {
+    "id": "study",
+    "name": "Daily study",
+    "kind": "log",
+    "metric": "hours",
+    "fields": [
+      {
+        "key": "topic",
+        "label": "Topic",
+        "type": "text"
+      },
+      {
+        "key": "subject",
+        "label": "Subject",
+        "type": "select",
+        "options": [
+          "Programming",
+          "Math",
+          "Language",
+          "Other"
+        ]
+      },
+      {
+        "key": "hours",
+        "label": "Hours",
+        "type": "number"
+      }
+    ]
+  }
+]
